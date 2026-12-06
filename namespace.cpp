@@ -20,5 +20,7 @@ int main (){
     //but for calling an specific namespace you have to call them by their name, like this : 
     cout<<second_one::vishal<<endl;
     cout<<first_one::vishal<<endl;
+
+
     return 0;
 }
